@@ -26,6 +26,7 @@
 * [PeerPush](https://peerpush.net/) – Product discovery platform for indie makers.
 * [Nick Launches](https://nicklaunches.com/) – Showcase a new product, reach other builders, and earn a backlink.
 * [IndieTool](https://www.indietool.io/) – Product launchpad and startup directory for indie founders to showcase launches and earn backlinks.
+* [Hatchlit](https://hatchlit.com/) – Daily board of new software where makers launch free and get found by people and AI search.
 ---
 
 ## 🧪 Pre-Launch & Beta
