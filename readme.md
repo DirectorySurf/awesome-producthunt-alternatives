@@ -26,6 +26,7 @@
 * [PeerPush](https://peerpush.net/) – Product discovery platform for indie makers.
 * [Nick Launches](https://nicklaunches.com/) – Showcase a new product, reach other builders, and earn a backlink.
 * [IndieTool](https://www.indietool.io/) – Product launchpad and startup directory for indie founders to showcase launches and earn backlinks.
+* [Daily Shipped](https://dailyshipped.com/) – Free daily launches with no paid queue; makers claim their page, readers vote for a weekly winner, and a Friday email.
 ---
 
 ## 🧪 Pre-Launch & Beta
