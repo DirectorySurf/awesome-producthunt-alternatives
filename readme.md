@@ -52,6 +52,7 @@
 * [Side Projectors](https://www.sideprojectors.com/) – Showcase and even sell side projects.
 * [Startup Stash](https://startupstash.com/) – Tool directory and startup resources.
 * [Startup Tools List](https://startuptoolslist.com) – Curated directory of startup tools across business modeling, validation, content creation, growth, and fundraising.
+* [CodeTrendy](https://codetrendy.com/) – Directory where builders list and discover new startups, dev tools and online products.
 
 ---
 
