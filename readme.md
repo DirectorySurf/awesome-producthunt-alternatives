@@ -49,7 +49,7 @@
 
 * [AlternativeTo](https://alternativeto.net/) – List your product as an alternative to existing tools.
 * [SaaSHub](https://www.saashub.com/) – Software discovery and alternatives, useful for long-term visibility.
-* [ShowMeYourSaaS](https://showmeyoursaas.com/) – Hand-reviewed SaaS directory from the r/ShowMeYourSaaS community, with product profiles, tool comparisons, and founder guides.
+* [ShowMeYourSaaS](https://showmeyoursaas.com/) – Hand-reviewed SaaS directory with product demo videos on its YouTube channel, from the r/ShowMeYourSaaS community.
 * [Side Projectors](https://www.sideprojectors.com/) – Showcase and even sell side projects.
 * [Startup Stash](https://startupstash.com/) – Tool directory and startup resources.
 * [Startup Tools List](https://startuptoolslist.com) – Curated directory of startup tools across business modeling, validation, content creation, growth, and fundraising.
