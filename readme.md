@@ -41,6 +41,7 @@
 * [Hacker News](https://news.ycombinator.com/show) – Submit with “Show HN” for developer-focused visibility.
 * [Indie Hackers](https://www.indiehackers.com/products) – Share your product with a community of indie founders.
 * [Reddit](https://www.reddit.com/r/SideProject/) – Subreddits like r/SideProject, r/startups, and r/Entrepreneur.
+* [r/ShowMeYourSaaS](https://www.reddit.com/r/ShowMeYourSaaS/) – Subreddit of 25K builders where SaaS makers share what they are building and get feedback.
 * [DEV Community](https://dev.to/) – Especially good for developer tools.
 
 ---
