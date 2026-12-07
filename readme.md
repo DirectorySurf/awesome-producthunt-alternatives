@@ -26,6 +26,7 @@
 * [PeerPush](https://peerpush.net/) – Product discovery platform for indie makers.
 * [Nick Launches](https://nicklaunches.com/) – Showcase a new product, reach other builders, and earn a backlink.
 * [IndieTool](https://www.indietool.io/) – Product launchpad and startup directory for indie founders to showcase launches and earn backlinks.
+* [ShipDesk](https://shipdesk.dev) – Weekly launch board for indie makers (Monday to Sunday), with a free launch and a dofollow link. Also lists apps for sale.
 ---
 
 ## 🧪 Pre-Launch & Beta
