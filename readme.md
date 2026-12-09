@@ -19,7 +19,7 @@
 * [BuildBoard](https://altern.ai/buildboard) – Launch anything.
 * [Semi Launch](https://semilaunch.com/) – Weekly launchpad where indie makers submit almost anything, from apps to unusual projects, and get votes and visibility.
 * [Peerlist Launchpad](https://peerlist.io/launchpad) – Weekly launches tied to your professional profile.
-* [Uneed](https://uneed.best) – Daily launches and newsletter exposure for indie products.
+* [Uneed](https://www.uneed.best) – Daily launch board for indie products: a free waiting line, or a paid launch on the date you choose with a guaranteed do-follow backlink.
 * [Fazier](https://fazier.com/) – Daily launch feed with badges and backlinks.
 * [MicroLaunch](https://microlaunch.net/) – Daily leaderboards and extended exposure for makers and startups.
 * [Betapage](https://betapage.co/) – Daily startup listings.
