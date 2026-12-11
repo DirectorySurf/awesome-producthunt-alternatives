@@ -23,7 +23,7 @@
 * [Fazier](https://fazier.com/) – Daily launch feed with badges and backlinks.
 * [MicroLaunch](https://microlaunch.net/) – Daily leaderboards and extended exposure for makers and startups.
 * [Betapage](https://betapage.co/) – Daily startup listings.
-* [PeerPush](https://peerpush.com/) – Product launch and discovery platform for indie makers, with a free launch queue.
+* [PeerPush](https://peerpush.com/) – Product launch and discovery platform for indie makers.
 * [Nick Launches](https://nicklaunches.com/) – Showcase a new product, reach other builders, and earn a backlink.
 * [IndieTool](https://www.indietool.io/) – Product launchpad and startup directory for indie founders to showcase launches and earn backlinks.
 ---
