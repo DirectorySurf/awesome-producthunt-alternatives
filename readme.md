@@ -65,8 +65,8 @@
   * [Submit AI Tools](https://submitaitools.org/) – Discover, compare, and list AI tools for free.
   * [Best of AI](https://bestofai.io/) – Directory of 1000+ handpicked AI tools, sorted by profession and category.
   * [Launch Llama](https://launchllama.co/) – AI tools directory and launch platform paired with a founder newsletter.
-  * [AITrustList](https://aitrustlist.com) – AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date..
-  * [AIHuntList](https://aihuntlist.com) – AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings..
+  * [AITrustList](https://aitrustlist.com) – AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
+  * [AIHuntList](https://aihuntlist.com) – AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
 * **Developer Tools & Open Source**
 
   * [Dev Hunt](https://devhunt.org/) – Launchpad for developer tools with weekly competitions.
