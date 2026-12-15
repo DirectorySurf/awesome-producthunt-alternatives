@@ -48,6 +48,7 @@
 ## 📚 Software Directories
 
 * [AlternativeTo](https://alternativeto.net/) – List your product as an alternative to existing tools.
+* [Awesome Tools](https://awesome.tools) – Curated AI, SaaS, and developer tools directory with hands-on benchmarks, verified pricing, and MCP/API submission support.
 * [SaaSHub](https://www.saashub.com/) – Software discovery and alternatives, useful for long-term visibility.
 * [Side Projectors](https://www.sideprojectors.com/) – Showcase and even sell side projects.
 * [Startup Stash](https://startupstash.com/) – Tool directory and startup resources.
