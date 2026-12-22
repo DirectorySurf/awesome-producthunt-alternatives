@@ -65,6 +65,7 @@
   * [Submit AI Tools](https://submitaitools.org/) – Discover, compare, and list AI tools for free.
   * [Best of AI](https://bestofai.io/) – Directory of 1000+ handpicked AI tools, sorted by profession and category.
   * [Launch Llama](https://launchllama.co/) – AI tools directory and launch platform paired with a founder newsletter.
+  * [Stepthrough](https://learn.ynteractive.com/content/ai-tools) – Free AI tools directory with hands-on lessons; free listings through a 1-minute [submit form](https://ynteractive.com/content/ai-tools/submit).
 
 * **Developer Tools & Open Source**
 
