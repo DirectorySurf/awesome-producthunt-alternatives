@@ -48,6 +48,7 @@
 ## 📚 Software Directories
 
 * [AlternativeTo](https://alternativeto.net/) – List your product as an alternative to existing tools.
+* [Altworthy](https://altworthy.com/submit) – Submit independent software for people moving away from Big Tech. Free listings are checked before publication.
 * [SaaSHub](https://www.saashub.com/) – Software discovery and alternatives, useful for long-term visibility.
 * [Side Projectors](https://www.sideprojectors.com/) – Showcase and even sell side projects.
 * [Startup Stash](https://startupstash.com/) – Tool directory and startup resources.
