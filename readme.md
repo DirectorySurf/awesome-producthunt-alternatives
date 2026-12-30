@@ -26,6 +26,7 @@
 * [PeerPush](https://peerpush.net/) – Product discovery platform for indie makers.
 * [Nick Launches](https://nicklaunches.com/) – Showcase a new product, reach other builders, and earn a backlink.
 * [IndieTool](https://www.indietool.io/) – Product launchpad and startup directory for indie founders to showcase launches and earn backlinks.
+* [Launchdog](https://launchdog.dev/) – Weekly launch board where makers launch from their AI coding agent over MCP and people vote. Free with a badge, or $9 to pick a week.
 ---
 
 ## 🧪 Pre-Launch & Beta
