@@ -26,6 +26,7 @@
 * [PeerPush](https://peerpush.net/) – Product discovery platform for indie makers.
 * [Nick Launches](https://nicklaunches.com/) – Showcase a new product, reach other builders, and earn a backlink.
 * [IndieTool](https://www.indietool.io/) – Product launchpad and startup directory for indie founders to showcase launches and earn backlinks.
+* [Launch Llama](https://tools.launchllama.co/) – Launch directory for AI tools and SaaS that sends the best launches each week to its newsletter network (74,000+ subscribers).
 ---
 
 ## 🧪 Pre-Launch & Beta
@@ -64,7 +65,6 @@
   * [AI Directory](https://aidirectory.website/) – Free catalog of newly launched and standout AI tools.
   * [Submit AI Tools](https://submitaitools.org/) – Discover, compare, and list AI tools for free.
   * [Best of AI](https://bestofai.io/) – Directory of 1000+ handpicked AI tools, sorted by profession and category.
-  * [Launch Llama](https://launchllama.co/) – AI tools directory and launch platform paired with a founder newsletter.
 
 * **Developer Tools & Open Source**
 
